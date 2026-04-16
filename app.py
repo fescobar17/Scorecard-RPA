@@ -22,7 +22,7 @@ st.markdown("""
 #  REEMPLAZA ESTA URL con la que Google Apps Script te dé
 #  al hacer el deploy (ver instrucciones en apps_script.gs)
 # ──────────────────────────────────────────────────────────
-APPS_SCRIPT_URL = "https://script.google.com/a/macros/krugercorporation.com/s/AKfycby7LpzDbDtkzHLSShviKHm78bIMSqjX-gsQ7083goCPUCa52sc-Iqf0X_DCAHu1Tu7H6Q/exec"
+APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyz9dbdr_Y3wPQLr16sFhBBeTlhhYHwW_DT_4q3f-qKAgJnXCr4UPmYFdyvZ7TH9qBJ/exec"
 
 codigo_html = f"""
 <style>
